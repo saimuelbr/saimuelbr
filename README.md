@@ -1,8 +1,15 @@
+## saimuelbr
 
-🚀 Sobre Mim
+**Languages with Experience**: JS, TS, PHP, Kotlin, C++ & Rust
 
-🔭 Atualmente, trabalhando atualmente em projetos diversos envolvendo o eco-sistema Android e Web.
+**Extra**: Reverse Engineering, LLM and Exploiting
 
-🌱 Sempre aprendendo novas tecnologias.
+<img src="https://img.shields.io/badge/Brave-FB542B?style=for-the-badge&logo=Brave&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![github stats](https://github-readme-stats.vercel.app/api?username=saimuelbr&show_icons=true)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+"In my mind, I'm the best. I might not be, but in my mind, I'm the best." - **Cristiano Ronaldo**
