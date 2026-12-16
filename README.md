@@ -8,7 +8,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-[![saimuelbr](https://gh-stats.com/api/saimuelbr?theme=onyx&widgets=grade)](https://gh-stats.com)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=saimuelbr&rank_icon=github&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=saimuelbr&rank_icon=github&include_all_commits=true&theme=dark)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
